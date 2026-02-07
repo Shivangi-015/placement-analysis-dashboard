@@ -1,0 +1,26 @@
+year,branch,total_students,placed_students,unplaced_students,placement_percentage,highest_package_LPA,median_package_LPA,lowest_package_LPA,avg_package_LPA,top_company_1,top_company_1_students,top_company_2,top_company_2_students,top_company_3,top_company_3_students,top_job_role_1,top_job_role_2,top_job_role_3,internship_conversion_rate_percent
+2020,Computer Science,180,150,30,83.33,32,8.5,3.2,9.1,Amazon,25,TCS,30,Infosys,20,Software Engineer,Backend Developer,Data Analyst,42
+2020,Information Technology,150,118,32,78.67,28,7.2,3.0,7.8,TCS,26,Infosys,22,Wipro,18,Software Developer,System Engineer,QA Analyst,38
+2020,Electronics,140,96,44,68.57,18,5.6,2.8,6.1,Intel,14,Tata Elxsi,18,Infosys,16,Embedded Engineer,VLSI Engineer,Test Engineer,31
+2020,Mechanical,160,88,72,55.0,14,4.8,2.5,5.0,L&T,20,Tata Motors,16,Bosch,14,Design Engineer,Production Engineer,Quality Engineer,27
+2020,Civil,120,54,66,45.0,10,4.2,2.2,4.5,L&T,18,Shapoorji Pallonji,14,Tata Projects,10,Site Engineer,Planning Engineer,Structural Engineer,24
+2021,Computer Science,185,162,23,87.57,36,9.2,3.5,9.8,Amazon,28,Microsoft,18,TCS,32,Software Engineer,Full Stack Developer,Data Scientist,48
+2021,Information Technology,155,128,27,82.58,30,7.8,3.2,8.2,Accenture,26,TCS,24,Infosys,20,Application Developer,Cloud Engineer,QA Analyst,41
+2021,Electronics,145,104,41,71.72,20,6.1,3.0,6.6,Qualcomm,12,Intel,16,Tata Elxsi,20,Embedded Engineer,IoT Engineer,VLSI Engineer,34
+2021,Mechanical,165,96,69,58.18,15,5.1,2.7,5.3,L&T,22,Bosch,18,Tata Motors,16,Design Engineer,Manufacturing Engineer,Maintenance Engineer,30
+2021,Civil,125,62,63,49.6,11,4.5,2.4,4.8,L&T,20,Tata Projects,14,Shapoorji Pallonji,12,Site Engineer,Planning Engineer,Quantity Surveyor,26
+2022,Computer Science,190,175,15,92.11,45,10.5,4.0,11.2,Amazon,32,Google,14,Microsoft,22,Software Engineer,Data Scientist,ML Engineer,55
+2022,Information Technology,160,140,20,87.5,34,8.6,3.6,9.0,Accenture,28,TCS,26,Capgemini,20,Software Engineer,Cloud Engineer,DevOps Engineer,47
+2022,Electronics,150,118,32,78.67,24,6.8,3.2,7.2,Qualcomm,16,Intel,20,Tata Elxsi,18,VLSI Engineer,Embedded Engineer,Hardware Engineer,39
+2022,Mechanical,170,112,58,65.88,18,5.6,3.0,5.9,L&T,24,Bosch,20,Tata Motors,18,Design Engineer,CAE Engineer,Production Engineer,35
+2022,Civil,130,74,56,56.92,13,4.9,2.6,5.2,L&T,22,Tata Projects,18,Shapoorji Pallonji,14,Site Engineer,Structural Engineer,Project Engineer,31
+2023,Computer Science,195,182,13,93.33,52,11.8,4.5,12.6,Google,16,Amazon,34,Microsoft,24,Software Engineer,AI Engineer,Data Scientist,61
+2023,Information Technology,165,148,17,89.7,38,9.4,4.0,9.9,Accenture,30,Infosys,24,TCS,22,Software Engineer,Cloud Engineer,DevOps Engineer,52
+2023,Electronics,155,125,30,80.65,26,7.4,3.5,7.8,Qualcomm,18,Intel,22,NVIDIA,10,Chip Design Engineer,VLSI Engineer,Embedded Engineer,42
+2023,Mechanical,175,118,57,67.43,20,6.1,3.2,6.4,L&T,26,Bosch,22,Ashok Leyland,16,Design Engineer,Manufacturing Engineer,Automation Engineer,38
+2023,Civil,135,78,57,57.78,14,5.2,2.8,5.5,L&T,24,Tata Projects,18,Shapoorji Pallonji,16,Site Engineer,Planning Engineer,Structural Engineer,33
+2024,Computer Science,200,190,10,95.0,58,13.2,5.0,14.1,Amazon,36,Google,18,Microsoft,26,Software Engineer,AI/ML Engineer,Platform Engineer,66
+2024,Information Technology,170,155,15,91.18,42,10.2,4.5,10.8,Accenture,32,TCS,28,Capgemini,22,Cloud Engineer,Full Stack Developer,DevOps Engineer,58
+2024,Electronics,160,132,28,82.5,30,8.1,3.8,8.6,NVIDIA,14,Qualcomm,20,Intel,24,Chip Design Engineer,VLSI Engineer,Embedded Systems Engineer,45
+2024,Mechanical,180,128,52,71.11,22,6.7,3.5,7.0,L&T,28,Bosch,24,Tata Motors,18,Automation Engineer,Design Engineer,Manufacturing Engineer,41
+2024,Civil,140,86,54,61.43,15,5.8,3.0,6.1,L&T,26,Tata Projects,20,Shapoorji Pallonji,18,Structural Engineer,Site Engineer,Project Planner,37
